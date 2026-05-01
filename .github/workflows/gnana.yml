@@ -1,0 +1,15 @@
+name:python tesh 
+  on:[push]
+
+    jobs:
+      test:
+        runs-on:ubuntu-latest
+          steps:
+          -name:checkout code
+          uses:actions/checkout@v4
+          -name:set up python
+          uses:actions/set-up python
+          with:
+          python-version"3.14"
+          -name:run test
+          run:python pg.py
